@@ -20,10 +20,7 @@ DATA.profile = {
 
   education: [
     { period: "2021.4–2025.9", text: "大阪大学大学院 生命機能研究科 5年一貫制博士課程 早期修了（理学博士）", sub: "Ph.D. in Science (Early Completion), Graduate School of Frontier Biosciences, The University of Osaka" },
-    { period: "2015.2", text: "牧園大学校 国際教育院（韓国・大田）英語研修 修了", sub: "English Language Program, International Education Institute, Mokwon University, South Korea" },
-    { period: "2014.8", text: "ナムディン看護大学・ベトナム赤十字社（ベトナム）海外研修", sub: "Nursing Research & Clinical Training, Nam Dinh University of Nursing / Vietnamese Red Cross, Vietnam" },
-    { period: "2014.2–2014.3", text: "認知症ケア施設（ニュージーランド）ボランティア", sub: "Care Volunteer, Dementia Care Facility, New Zealand" }
-  ],
+   ],
 
   // 選抜プログラム・研修・認定資格
   programs: [
@@ -36,9 +33,12 @@ DATA.profile = {
     { period: "2023.4–2025.9", text: "大阪大学 超域イノベーション博士課程プログラム 修了", sub: "Completed Cross-boundary Innovation (CBI) Program, The University of Osaka" },
     { period: "2023.4–2025.3", text: "大阪大学「社会と知の統合」を実現するイノベーション博士人材フェローシップ フェロー（DC2採用により辞退）", sub: "Fellow, Innovation Doctoral Fellowship, The University of Osaka (declined upon DC2 appointment)" },
     { period: "2023.1–2023.3", text: "大阪産業局 第59期創業チャレンジゼミ 修了", sub: "Completed 59th Entrepreneurship Challenge Seminar, Osaka Business Development Agency" },
-    { period: "2022.10–2023.6", text: "Plug and Play University Program フェロー", sub: "Fellow, Plug and Play University Program" },
+    { period: "2022.10–2023.6", text: "Plug and Play University Program", sub: "Fellow, Plug and Play University Program" },
     { period: "2021.7", text: "日本アロマ環境協会（AEAJ）認定 アロマテラピーアドバイザー", sub: "Certified Aromatherapy Advisor, Aroma Environment Association of Japan (AEAJ)" },
-    { period: "2021.4", text: "NARD JAPAN（現 College International of Aromatherapy Dominique Baudoux）認定 アロマ・アドバイザー", sub: "Certified Aroma Advisor, NARD JAPAN (now College International of Aromatherapy Dominique Baudoux)" }
+    { period: "2021.4", text: "NARD JAPAN（現 College International of Aromatherapy Dominique Baudoux）認定 アロマ・アドバイザー", sub: "Certified Aroma Advisor, NARD JAPAN (now College International of Aromatherapy Dominique Baudoux)" },
+   { period: "2015.2", text: "牧園大学校 国際教育院（韓国・大田）英語研修 修了", sub: "English Language Program, International Education Institute, Mokwon University, South Korea" },
+    { period: "2014.8", text: "ナムディン看護大学・ベトナム赤十字社（ベトナム）海外研修", sub: "Nursing Research & Clinical Training, Nam Dinh University of Nursing / Vietnamese Red Cross, Vietnam" },
+    { period: "2014.2–2014.3", text: "認知症ケア施設（ニュージーランド）ボランティア", sub: "Care Volunteer, Dementia Care Facility, New Zealand" }
   ],
 
   contact: {
