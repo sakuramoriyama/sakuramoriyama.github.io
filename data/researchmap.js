@@ -64,7 +64,7 @@ DATA.rm = {
    "year": "2025",
    "period": "2025–2027",
    "title": "新型ヒト嗅覚受容体匂いセンサーによるアロマ精油の作用機構の解明",
-   "program": "日本学術振興会",
+   "program": "日本学術振興会 科学研究費助成事業（DC2）",
    "role": "",
    "desc": "",
    "relatedResearch": [
@@ -84,7 +84,7 @@ DATA.rm = {
    "year": "2024",
    "period": "2024–2025",
    "title": "国内外のアロマ精油に関する調査・現状分析に基づいたサステナブルなビジネスモデルの構築",
-   "program": "大阪大学超域イノベーション博士課程プログラム",
+   "program": "大阪大学超域イノベーション博士課程プログラム 自主実践活動助成金",
    "role": "",
    "desc": "",
    "relatedResearch": []
@@ -92,8 +92,8 @@ DATA.rm = {
   {
    "year": "2023",
    "period": "2023–2025",
-   "title": "Development of Human Olfactory Receptor-Expressing Sensors as a Foundation for the Digitalization of Scent Information",
-   "program": "Japan Science and Technology Agency (JST)",
+   "title": "匂いデジタル化情報の基盤となるヒト嗅覚受容体発現センサーの開発について",
+   "program": "大阪大学（JST科学技術イノベーション創出に向けた大学フェローシップ創設事業）",
    "role": "",
    "desc": "",
    "relatedResearch": [
@@ -104,7 +104,7 @@ DATA.rm = {
    "year": "2024",
    "period": "2024–2025",
    "title": "ヒト嗅覚による匂い・香り受容機構に関する研究",
-   "program": "大阪大学産業科学研究所",
+   "program": "大阪大学産業科学研究所 若手海外派遣資金",
    "role": "",
    "desc": "",
    "relatedResearch": [
